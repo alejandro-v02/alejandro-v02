@@ -87,16 +87,15 @@ Soy desarrollador **full-stack** formado en el **SENA** (Análisis y Desarrollo 
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="30" height="30" align="center" /> Estadísticas
 
-<!-- TU-STATS.vercel.app    = tu fork de anuraghazra/github-readme-stats desplegado en Vercel (variable PAT_1)
-     TU-ACTIVITY.vercel.app = tu fork de Ashutosh00710/github-readme-activity-graph desplegado en Vercel (variable TOKEN) -->
+<!-- Se generan con .github/workflows/perfil.yml y se guardan en la rama "output" -->
 <div align="center">
 
-<img src="https://TU-STATS.vercel.app/api?username=alejandro-v02&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=30D158&text_color=D4D4D4&ring_color=30D158&border_radius=20&rank_icon=github" height="175" alt="estadísticas"/>
-<img src="https://TU-STATS.vercel.app/api/top-langs/?username=alejandro-v02&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=D4D4D4&border_radius=20" height="175" alt="lenguajes"/>
+<img src="https://raw.githubusercontent.com/alejandro-v02/alejandro-v02/output/stats.svg" width="48%" alt="estadísticas"/>
+<img src="https://raw.githubusercontent.com/alejandro-v02/alejandro-v02/output/langs.svg" width="48%" alt="lenguajes"/>
 
 <img src="https://streak-stats.demolab.com/?user=alejandro-v02&hide_border=true&background=0A0A0A&stroke=3A3A3A&ring=FF9F0A&fire=FF9F0A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF9F0A&sideLabels=BDBDBD&dates=8A8A8A&border_radius=20&locale=es&timezone=America/Bogota" width="80%" alt="racha"/>
 
-<img src="https://TU-ACTIVITY.vercel.app/graph?username=alejandro-v02&bg_color=0A0A0A&color=BDBDBD&line=0A84FF&point=FFFFFF&area=true&area_color=0A84FF&title_color=FFFFFF&hide_border=true&radius=20&custom_title=Actividad%20de%20contribuciones" width="100%" alt="gráfica de actividad"/>
+<img src="https://raw.githubusercontent.com/alejandro-v02/alejandro-v02/output/activity.svg" width="100%" alt="gráfica de actividad"/>
 
 </div>
 
@@ -104,7 +103,7 @@ Soy desarrollador **full-stack** formado en el **SENA** (Análisis y Desarrollo 
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="30" height="30" align="center" /> Mi contribución, en forma de serpiente
 
-<!-- Se genera con .github/workflows/snake.yml (ver instrucciones) -->
+<!-- Se genera con .github/workflows/perfil.yml -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alejandro-v02/alejandro-v02/output/github-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/alejandro-v02/alejandro-v02/output/github-snake.svg" alt="serpiente de contribuciones" width="100%"/>
