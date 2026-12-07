@@ -87,16 +87,16 @@ Soy desarrollador **full-stack** formado en el **SENA** (Análisis y Desarrollo 
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="30" height="30" align="center" /> Estadísticas
 
-<!-- Si las tarjetas de github-readme-stats no cargan, la instancia pública está saturada:
-     haz deploy gratis de tu propia instancia en Vercel (github.com/anuraghazra/github-readme-stats) y cambia el dominio. -->
+<!-- TU-STATS.vercel.app    = tu fork de anuraghazra/github-readme-stats desplegado en Vercel (variable PAT_1)
+     TU-ACTIVITY.vercel.app = tu fork de Ashutosh00710/github-readme-activity-graph desplegado en Vercel (variable TOKEN) -->
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=alejandro-v02&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=30D158&text_color=D4D4D4&ring_color=30D158&border_radius=20&rank_icon=github" height="175" alt="estadísticas"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandro-v02&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=D4D4D4&border_radius=20" height="175" alt="lenguajes"/>
+<img src="https://TU-STATS.vercel.app/api?username=alejandro-v02&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=30D158&text_color=D4D4D4&ring_color=30D158&border_radius=20&rank_icon=github" height="175" alt="estadísticas"/>
+<img src="https://TU-STATS.vercel.app/api/top-langs/?username=alejandro-v02&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=D4D4D4&border_radius=20" height="175" alt="lenguajes"/>
 
-<img src="https://streak-stats.demolab.com/?user=alejandro-v02&hide_border=true&background=0A0A0A&stroke=3A3A3A&ring=FF9F0A&fire=FF9F0A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF9F0A&sideLabels=BDBDBD&dates=8A8A8A&border_radius=20&locale=es" width="80%" alt="racha"/>
+<img src="https://streak-stats.demolab.com/?user=alejandro-v02&hide_border=true&background=0A0A0A&stroke=3A3A3A&ring=FF9F0A&fire=FF9F0A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF9F0A&sideLabels=BDBDBD&dates=8A8A8A&border_radius=20&locale=es&timezone=America/Bogota" width="80%" alt="racha"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alejandro-v02&bg_color=0A0A0A&color=BDBDBD&line=0A84FF&point=FFFFFF&area=true&area_color=0A84FF&title_color=FFFFFF&hide_border=true&radius=20&custom_title=Actividad%20de%20contribuciones" width="100%" alt="gráfica de actividad"/>
+<img src="https://TU-ACTIVITY.vercel.app/graph?username=alejandro-v02&bg_color=0A0A0A&color=BDBDBD&line=0A84FF&point=FFFFFF&area=true&area_color=0A84FF&title_color=FFFFFF&hide_border=true&radius=20&custom_title=Actividad%20de%20contribuciones" width="100%" alt="gráfica de actividad"/>
 
 </div>
 
