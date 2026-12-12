@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#30D158"/><stop offset=".5" stop-color="#2a2a2a"/><stop offset="1" stop-color="#0A84FF"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="397" height="227" rx="20" fill="#0a0a0a" stroke="url(#b)" stroke-width="2"/>
+<text x="28" y="40" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">Estadísticas de GitHub</text><g><circle cx="34" cy="69" r="5" fill="#30D158"/>
+<text x="50" y="74" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Contribuciones (último año)</text>
+<text x="372" y="74" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#30D158">950</text></g><g><circle cx="34" cy="95" r="5" fill="#0A84FF"/>
+<text x="50" y="100" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Commits</text>
+<text x="372" y="100" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0A84FF">903</text></g><g><circle cx="34" cy="121" r="5" fill="#BF5AF2"/>
+<text x="50" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Pull requests</text>
+<text x="372" y="126" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#BF5AF2">25</text></g><g><circle cx="34" cy="147" r="5" fill="#FF9F0A"/>
+<text x="50" y="152" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Issues</text>
+<text x="372" y="152" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FF9F0A">1</text></g><g><circle cx="34" cy="173" r="5" fill="#64D2FF"/>
+<text x="50" y="178" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Repositorios públicos</text>
+<text x="372" y="178" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#64D2FF">21</text></g><g><circle cx="34" cy="199" r="5" fill="#FF375F"/>
+<text x="50" y="204" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#d4d4d4">Estrellas</text>
+<text x="372" y="204" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FF375F">7</text></g></svg>
